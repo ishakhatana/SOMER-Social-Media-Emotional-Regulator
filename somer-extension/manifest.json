@@ -1,0 +1,84 @@
+{
+  "manifest_version": 3,
+  "name": "SOMER - Social Media Emotional Regulator",
+  "version": "1.6.0",
+  "description": "Real-time emotional load detection and feed rebalancing for Instagram and YouTube.",
+
+  "permissions": [
+    "storage",
+    "alarms",
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "https://www.instagram.com/*",
+    "https://www.youtube.com/*",
+    "http://localhost/*"
+  ],
+
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": [
+        "content/common/els-engine.js",
+        "content/common/spiral-detector.js",
+        "content/common/balance-injector.js",
+        "content/instagram.js"
+      ],
+      "css": ["styles/overlay.css"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": [
+        "content/common/els-engine.js",
+        "content/common/spiral-detector.js",
+        "content/common/balance-injector.js",
+        "content/youtube.js"
+      ],
+      "css": ["styles/overlay.css"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "SOMER",
+    "default_icon": {
+      "16":  "icons/icon-16.png",
+      "32":  "icons/icon-32.png",
+      "48":  "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+
+  "icons": {
+    "16":  "icons/icon-16.png",
+    "32":  "icons/icon-32.png",
+    "48":  "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "data/balance-content.json",
+        "content/workers/els-worker.js",
+        "content/workers/somer_els_quantised.onnx",
+        "content/workers/vocab.json",
+        "content/workers/model_manifest.json",
+        "styles/overlay.css",
+        "icons/*.png"
+      ],
+      "matches": [
+        "https://www.instagram.com/*",
+        "https://www.youtube.com/*"
+      ]
+    }
+  ]
+}

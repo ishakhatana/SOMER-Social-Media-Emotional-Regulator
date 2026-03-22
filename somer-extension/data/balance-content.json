@@ -1,0 +1,351 @@
+{
+  "version": "1.1",
+  "items": [
+
+    {
+      "id": "fc_001",
+      "type": "factual_card",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 12,
+      "title": "Putting It in Perspective",
+      "body": "While today's headlines feel overwhelming, global extreme poverty has fallen by more than half since 1990. Over 1 billion people have been lifted out of poverty. Progress is real, even when it does not trend."
+    },
+
+    {
+      "id": "fc_002",
+      "type": "factual_card",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 15,
+      "title": "Climate: The Other Side of the Story",
+      "body": "Renewable energy is now the cheapest electricity source in history. Solar capacity has grown 300x in the last decade. The clean energy transition is happening faster than most models predicted."
+    },
+
+    {
+      "id": "fc_003",
+      "type": "factual_card",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 10,
+      "title": "Why Your Feed Feels Heavy Right Now",
+      "body": "Negative news gets 6x more clicks than positive news, so algorithms flood your feed with it. That does not mean the world is only bad. It means the feed is designed to make it feel that way. You are allowed to step back."
+    },
+
+    {
+      "id": "fc_004",
+      "type": "factual_card",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 13,
+      "title": "The Global Kindness Data",
+      "body": "The 2024 World Happiness Report found that acts of helping strangers have increased globally since 2020. More people are donating, volunteering, and checking on neighbours than at any measured point in recent history."
+    },
+
+    {
+      "id": "fc_005",
+      "type": "factual_card",
+      "ageGroup": "adult",
+      "language": "en",
+      "elsScore": 14,
+      "title": "About the Anxiety Spiral You Just Experienced",
+      "body": "When you doomscroll, your amygdala treats each negative headline as a survival threat. Cortisol accumulates. This is not weakness, it is your nervous system doing its job. Physical interruption resets it: stand up, take 10 steps, drink water."
+    },
+
+    {
+      "id": "up_001",
+      "type": "uplifting",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 8,
+      "title": "Someone Did Something Amazing Today",
+      "body": "A 17-year-old in Nairobi built a solar-powered water purifier from scrap metal, now serving 300 families clean water daily. Human ingenuity is always quietly at work, it just rarely goes viral."
+    },
+
+    {
+      "id": "up_002",
+      "type": "uplifting",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 5,
+      "title": "The Science of Feeling Better",
+      "body": "Your brain cannot tell the difference between a real smile and a forced one, both trigger dopamine release. Even a 20-second micro-rest (close your eyes, breathe slowly) measurably lowers cortisol. You have that power right now."
+    },
+
+    {
+      "id": "up_003",
+      "type": "uplifting",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 7,
+      "title": "What is Going Right This Week",
+      "body": "A coral reef restoration project in the Philippines brought back fish populations by 40% in just 3 years. A village in Portugal ran entirely on renewable energy for a full week. Small wins. Real wins. Happening without fanfare."
+    },
+
+    {
+      "id": "up_004",
+      "type": "uplifting",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 6,
+      "title": "Animals Are Out Here Being Wonderful",
+      "body": "Sea otters hold hands while they sleep so they do not drift apart. Elephants comfort each other by touching with their trunks when one is sad. Crows remember the faces of humans who were kind to them and bring small gifts in return."
+    },
+
+    {
+      "id": "br_001",
+      "type": "breathing",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 3,
+      "title": "30-Second Reset",
+      "body": "Box breathing used by Navy SEALs to reset under pressure. Breathe IN for 4 counts. HOLD for 4 counts. Breathe OUT for 6 counts. Hold for 2 counts. Repeat twice. That is it. It works."
+    },
+
+    {
+      "id": "br_002",
+      "type": "breathing",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 4,
+      "title": "You Are Not the Algorithm",
+      "body": "The feed does not know how you feel, it only knows what you clicked. You are allowed to step away right now for 5 minutes. The news will still be there. Your nervous system needs the break more than the feed needs your attention."
+    },
+
+    {
+      "id": "br_003",
+      "type": "breathing",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 3,
+      "title": "Ground Yourself Right Now",
+      "body": "The 5-4-3-2-1 technique. Name 5 things you can see. Name 4 things you can touch. Name 3 things you can hear. Name 2 things you can smell. Name 1 thing you can taste. You are here. You are safe."
+    },
+
+    {
+      "id": "vid_cat_001",
+      "type": "video_suggestion",
+      "category": "cute_animals",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 2,
+      "title": "Tiny Kittens Being Absolutely Adorable",
+      "body": "Sometimes the best reset is 3 minutes of kittens discovering the world for the first time. Research shows that watching cute animals measurably lowers cortisol.",
+      "videoId": "OtRRUEs2UgU",
+      "channelName": "The Dodo",
+      "duration": "3:24",
+      "moodTag": "instant_joy"
+    },
+
+    {
+      "id": "vid_cat_002",
+      "type": "video_suggestion",
+      "category": "cute_animals",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 2,
+      "title": "Baby Pandas Learning to Walk",
+      "body": "Baby pandas falling over and getting back up. A perfect metaphor for everything, and also just genuinely heartwarming.",
+      "videoId": "BFZG0IqBFB8",
+      "channelName": "iPanda",
+      "duration": "4:11",
+      "moodTag": "warm_fuzzy"
+    },
+
+    {
+      "id": "vid_cat_003",
+      "type": "video_suggestion",
+      "category": "cute_animals",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 3,
+      "title": "Cats Being Gloriously Weird",
+      "body": "A compilation of cats doing exactly what they want, completely unbothered by everything. Iconic behaviour.",
+      "videoId": "T0JFZA_LDPQ",
+      "channelName": "Viral Cats",
+      "duration": "5:02",
+      "moodTag": "instant_joy"
+    },
+
+    {
+      "id": "vid_dog_001",
+      "type": "video_suggestion",
+      "category": "cute_animals",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 2,
+      "title": "Golden Retrievers Being Pure Happiness",
+      "body": "Golden retrievers have exactly one setting: joy. Watch and absorb some of that energy.",
+      "videoId": "v4YQmqoU_84",
+      "channelName": "The Dodo",
+      "duration": "4:38",
+      "moodTag": "warm_fuzzy"
+    },
+
+    {
+      "id": "vid_otter_001",
+      "type": "video_suggestion",
+      "category": "cute_animals",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 2,
+      "title": "Sea Otters Holding Hands",
+      "body": "Sea otters hold hands while they sleep so they do not drift apart. This is real. This is the world we live in.",
+      "videoId": "epUk3T2Kfno",
+      "channelName": "Monterey Bay Aquarium",
+      "duration": "1:47",
+      "moodTag": "warm_fuzzy"
+    },
+
+    {
+      "id": "vid_dog_002",
+      "type": "video_suggestion",
+      "category": "cute_animals",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 3,
+      "title": "Dogs Seeing Snow for the First Time",
+      "body": "Dogs experiencing snow for the first time is pure, uncut joy. No context needed. Just watch.",
+      "videoId": "HNJ_EcJxMoI",
+      "channelName": "The Dodo",
+      "duration": "3:15",
+      "moodTag": "instant_joy"
+    },
+
+    {
+      "id": "vid_med_001",
+      "type": "video_suggestion",
+      "category": "meditation",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 3,
+      "title": "5-Minute Guided Breathing for Anxiety",
+      "body": "A short guided breathing session designed specifically for when you are feeling overwhelmed. No experience needed. Just press play.",
+      "videoId": "inpok4MKVLM",
+      "channelName": "Headspace",
+      "duration": "5:00",
+      "moodTag": "calm_reset"
+    },
+
+    {
+      "id": "vid_med_002",
+      "type": "video_suggestion",
+      "category": "meditation",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 2,
+      "title": "10-Minute Meditation for Stress",
+      "body": "One of the most-watched guided meditations on YouTube. Calm voice, no fluff, genuinely works. Used by millions of people to reset after a difficult day.",
+      "videoId": "z6X5oEIg6Ak",
+      "channelName": "Great Meditation",
+      "duration": "10:00",
+      "moodTag": "deep_calm"
+    },
+
+    {
+      "id": "vid_med_003",
+      "type": "video_suggestion",
+      "category": "meditation",
+      "ageGroup": "adult",
+      "language": "en",
+      "elsScore": 3,
+      "title": "Calming Piano Music",
+      "body": "No words. No news. Just peaceful piano music to give your nervous system a break. Perfect for studying, resting, or just breathing.",
+      "videoId": "77ZozI0rw7w",
+      "channelName": "Relaxing Piano Music",
+      "duration": "1:00:00",
+      "moodTag": "deep_calm"
+    },
+
+    {
+      "id": "vid_med_004",
+      "type": "video_suggestion",
+      "category": "meditation",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 2,
+      "title": "Rain Sounds for Relaxation",
+      "body": "Gentle rain on leaves. No news, no drama, no algorithm. Just rain. Your brain needs this more than another headline.",
+      "videoId": "q76bMs-NwRk",
+      "channelName": "Relaxing Sounds",
+      "duration": "3:00:00",
+      "moodTag": "deep_calm"
+    },
+
+    {
+      "id": "vid_nat_001",
+      "type": "video_suggestion",
+      "category": "nature",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 4,
+      "title": "BBC Earth - Most Soothing Moments",
+      "body": "Planet Earth footage so beautiful it physically calms the nervous system. David Attenborough narrating things going right in the natural world.",
+      "videoId": "c0tZGkHV_oE",
+      "channelName": "BBC Earth",
+      "duration": "8:22",
+      "moodTag": "wonder"
+    },
+
+    {
+      "id": "vid_nat_002",
+      "type": "video_suggestion",
+      "category": "nature",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 3,
+      "title": "Timelapse of Flowers Blooming",
+      "body": "Watch flowers open in timelapse. Something about watching things grow quietly, on their own schedule, is deeply calming.",
+      "videoId": "G7R4I5DBHSY",
+      "channelName": "Nature Relaxation Films",
+      "duration": "6:14",
+      "moodTag": "wonder"
+    },
+
+    {
+      "id": "vid_nat_003",
+      "type": "video_suggestion",
+      "category": "nature",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 3,
+      "title": "Underwater Coral Reef - 4K",
+      "body": "A slow drift through a thriving coral reef. Colourful fish, silence, and a reminder that 71% of the planet is this peaceful.",
+      "videoId": "RjUMFmRKPqY",
+      "channelName": "Coral Reef Films",
+      "duration": "15:00",
+      "moodTag": "calm_reset"
+    },
+
+    {
+      "id": "vid_fun_001",
+      "type": "video_suggestion",
+      "category": "wholesome",
+      "ageGroup": "teen",
+      "language": "en",
+      "elsScore": 4,
+      "title": "Wholesome Moments That Restore Your Faith",
+      "body": "A compilation of humans and animals being genuinely kind to each other. The world has more of this than the news shows.",
+      "videoId": "5QLdpR80HGE",
+      "channelName": "Kyoot",
+      "duration": "7:42",
+      "moodTag": "warm_fuzzy"
+    },
+
+    {
+      "id": "vid_ch_001",
+      "type": "video_suggestion",
+      "category": "cute_animals",
+      "ageGroup": "child",
+      "language": "en",
+      "elsScore": 2,
+      "title": "Baby Animals Being Silly",
+      "body": "Baby ducks, lambs, and piglets discovering the world. Absolutely zero stress content.",
+      "videoId": "kO5oAFgHGSo",
+      "channelName": "The Dodo Kids",
+      "duration": "4:00",
+      "moodTag": "instant_joy"
+    }
+
+  ]
+}

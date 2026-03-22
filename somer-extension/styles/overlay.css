@@ -1,0 +1,751 @@
+/*  SOMER Extension Styles  */
+/* Scoped to .somer-* to avoid conflicts with host platform CSS              */
+
+:root {
+  --somer-primary:   #1A6B8A;
+  --somer-mint:      #2ECC9E;
+  --somer-amber:     #F2994A;
+  --somer-dark:      #1C2D3A;
+  --somer-light:     #E8F4F8;
+  --somer-white:     #FFFFFF;
+  --somer-muted:     #6B8899;
+  --somer-border:    #C5DDE8;
+  --somer-shadow:    0 4px 24px rgba(26,107,138,0.15);
+  --somer-radius:    16px;
+  --somer-font:      -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+
+/*  Balance Card  */
+
+.somer-card {
+  font-family:    var(--somer-font);
+  background:     var(--somer-white);
+  border:         2px solid var(--somer-border);
+  border-radius:  var(--somer-radius);
+  box-shadow:     var(--somer-shadow);
+  margin:         16px 0;
+  overflow:       hidden;
+  transition:     opacity 0.3s ease, transform 0.3s ease;
+  max-width:      620px;
+  width:          100%;
+  position:       relative;
+  z-index:        9000;
+}
+
+.somer-card--dismissed {
+  opacity:   0;
+  transform: translateY(-8px);
+}
+
+.somer-card--breathing {
+  border-color: var(--somer-mint);
+  background:   linear-gradient(135deg, #EAF9F4 0%, #FFFFFF 100%);
+}
+
+.somer-card--factual_card {
+  border-color: var(--somer-primary);
+  background:   linear-gradient(135deg, #E8F4F8 0%, #FFFFFF 100%);
+}
+
+.somer-card--uplifting {
+  border-color: var(--somer-amber);
+  background:   linear-gradient(135deg, #FEF9EE 0%, #FFFFFF 100%);
+}
+
+.somer-card__header {
+  display:         flex;
+  align-items:     center;
+  justify-content: space-between;
+  padding:         12px 16px 8px;
+  border-bottom:   1px solid var(--somer-border);
+}
+
+.somer-card__brand {
+  display:     flex;
+  align-items: center;
+  gap:         10px;
+}
+
+.somer-card__logo {
+  font-size:   13px;
+  font-weight: 700;
+  color:       var(--somer-primary);
+  letter-spacing: 0.05em;
+}
+
+.somer-card__type {
+  font-size:        12px;
+  color:            var(--somer-muted);
+  background:       var(--somer-light);
+  padding:          3px 10px;
+  border-radius:    20px;
+  font-weight:      500;
+}
+
+.somer-card__close {
+  background:   none;
+  border:       none;
+  cursor:       pointer;
+  color:        var(--somer-muted);
+  font-size:    16px;
+  padding:      4px 8px;
+  border-radius: 8px;
+  transition:   background 0.2s;
+  line-height:  1;
+}
+.somer-card__close:hover {
+  background: var(--somer-light);
+  color:      var(--somer-dark);
+}
+
+.somer-card__body {
+  padding: 16px;
+}
+
+.somer-card__title {
+  font-size:   16px;
+  font-weight: 700;
+  color:       var(--somer-dark);
+  margin:      0 0 8px 0;
+  line-height: 1.35;
+}
+
+.somer-card__text {
+  font-size:   14px;
+  color:       #374151;
+  line-height: 1.65;
+  margin:      0;
+  white-space: pre-line;
+}
+
+.somer-card__footer {
+  display:         flex;
+  align-items:     center;
+  justify-content: space-between;
+  padding:         10px 16px 14px;
+  border-top:      1px solid var(--somer-border);
+  flex-wrap:       wrap;
+  gap:             8px;
+}
+
+.somer-card__feedback {
+  display:     flex;
+  align-items: center;
+  gap:         8px;
+}
+
+.somer-card__feedback-label {
+  font-size: 12px;
+  color:     var(--somer-muted);
+}
+
+.somer-card__btn {
+  font-size:     12px;
+  padding:       5px 12px;
+  border-radius: 20px;
+  border:        1px solid var(--somer-border);
+  background:    var(--somer-white);
+  cursor:        pointer;
+  transition:    all 0.2s;
+  font-family:   var(--somer-font);
+}
+.somer-card__btn:hover {
+  background: var(--somer-light);
+}
+.somer-card__btn--yes:hover { border-color: var(--somer-mint); }
+.somer-card__btn--no:hover  { border-color: #FDA4A4; }
+
+.somer-card__thanks {
+  font-size: 12px;
+  color:     var(--somer-mint);
+  font-weight: 600;
+}
+
+.somer-card__learn {
+  font-size:       12px;
+  color:           var(--somer-primary);
+  text-decoration: none;
+  font-weight:     500;
+}
+.somer-card__learn:hover { text-decoration: underline; }
+
+/*  Soft Nudge Banner  */
+
+.somer-nudge {
+  display:       flex;
+  align-items:   center;
+  gap:           10px;
+  background:    var(--somer-light);
+  border-left:   4px solid var(--somer-primary);
+  border-radius: 0 10px 10px 0;
+  padding:       10px 14px;
+  margin:        8px 0;
+  font-family:   var(--somer-font);
+  animation:     somerFadeIn 0.4s ease;
+  max-width:     620px;
+  position:      relative;
+  z-index:       9000;
+}
+
+.somer-nudge__icon {
+  color:       var(--somer-primary);
+  font-size:   18px;
+  flex-shrink: 0;
+}
+
+.somer-nudge__text {
+  font-size:   13px;
+  color:       var(--somer-dark);
+  flex:        1;
+  line-height: 1.4;
+}
+
+.somer-nudge__close {
+  background:   none;
+  border:       none;
+  cursor:       pointer;
+  color:        var(--somer-muted);
+  font-size:    14px;
+  flex-shrink:  0;
+  padding:      2px 6px;
+  border-radius: 6px;
+}
+.somer-nudge__close:hover { background: var(--somer-border); }
+
+/*  Fullscreen Breathing Overlay  */
+
+.somer-overlay {
+  position:       fixed;
+  inset:          0;
+  background:     rgba(26, 45, 58, 0.88);
+  z-index:        2147483647; /* maximum z-index */
+  display:        flex;
+  align-items:    center;
+  justify-content: center;
+  animation:      somerFadeIn 0.5s ease;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.somer-overlay--hidden {
+  opacity:    0;
+  transition: opacity 0.4s ease;
+}
+
+.somer-overlay__box {
+  background:    var(--somer-white);
+  border-radius: 24px;
+  padding:       48px 40px;
+  max-width:     440px;
+  width:         90%;
+  text-align:    center;
+  box-shadow:    0 20px 60px rgba(0,0,0,0.4);
+}
+
+.somer-overlay__brand {
+  font-size:      14px;
+  font-weight:    700;
+  color:          var(--somer-primary);
+  letter-spacing: 0.1em;
+  margin-bottom:  16px;
+}
+
+.somer-overlay__title {
+  font-family: var(--somer-font);
+  font-size:   28px;
+  font-weight: 700;
+  color:       var(--somer-dark);
+  margin:      0 0 10px;
+}
+
+.somer-overlay__subtitle {
+  font-size:     15px;
+  color:         var(--somer-muted);
+  line-height:   1.6;
+  margin-bottom: 32px;
+}
+
+/* Breathing animation circle */
+.somer-breathing {
+  display:        flex;
+  flex-direction: column;
+  align-items:    center;
+  gap:            16px;
+  margin:         0 0 24px;
+}
+
+.somer-breathing__circle {
+  width:           120px;
+  height:          120px;
+  border-radius:   50%;
+  background:      radial-gradient(circle, var(--somer-mint) 0%, var(--somer-primary) 100%);
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  animation:       somerBreathe 14s ease-in-out infinite;
+  box-shadow:      0 0 0 0 rgba(44, 204, 158, 0.4);
+}
+
+.somer-breathing__text {
+  font-family: var(--somer-font);
+  font-size:   13px;
+  font-weight: 600;
+  color:       var(--somer-white);
+  text-align:  center;
+  animation:   somerBreathText 14s ease-in-out infinite;
+}
+
+.somer-breathing__instruction {
+  font-size: 13px;
+  color:     var(--somer-muted);
+}
+
+.somer-overlay__steps {
+  display:         flex;
+  justify-content: center;
+  gap:             24px;
+  margin-bottom:   28px;
+}
+.somer-overlay__steps span {
+  font-size:   12px;
+  font-weight: 600;
+  color:       var(--somer-muted);
+  background:  var(--somer-light);
+  padding:     6px 14px;
+  border-radius: 20px;
+}
+
+.somer-overlay__skip {
+  background:    var(--somer-primary);
+  color:         var(--somer-white);
+  border:        none;
+  border-radius: 30px;
+  padding:       14px 32px;
+  font-size:     15px;
+  font-weight:   600;
+  cursor:        pointer;
+  font-family:   var(--somer-font);
+  transition:    background 0.2s, transform 0.1s;
+  display:       block;
+  width:         100%;
+  margin-bottom: 16px;
+}
+.somer-overlay__skip:hover {
+  background:  #155974;
+  transform:   translateY(-1px);
+}
+
+.somer-overlay__note {
+  font-size:  12px;
+  color:      var(--somer-muted);
+  margin:     0;
+  line-height: 1.5;
+}
+
+/*  Keyframe Animations  */
+
+@keyframes somerFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* 14s cycle: 4s in, 4s hold, 6s out */
+@keyframes somerBreathe {
+  0%   { transform: scale(0.75); box-shadow: 0 0 0 0 rgba(44,204,158,0.5); }
+  28%  { transform: scale(1.2);  box-shadow: 0 0 0 20px rgba(44,204,158,0.1); }  /* IN 4s */
+  57%  { transform: scale(1.2);  box-shadow: 0 0 0 20px rgba(44,204,158,0.1); }  /* HOLD 4s */
+  100% { transform: scale(0.75); box-shadow: 0 0 0 0 rgba(44,204,158,0); }       /* OUT 6s */
+}
+
+@keyframes somerBreathText {
+  0%   { content: 'Breathe in';  opacity: 1; }
+  28%  { opacity: 1; }
+  29%  { opacity: 0; }
+  30%  { opacity: 1; }
+  57%  { opacity: 1; }
+  58%  { opacity: 0; }
+  59%  { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+/*  About SOMER Modal  */
+
+.somer-about-modal {
+  position:        fixed;
+  inset:           0;
+  z-index:         2147483647;
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  animation:       somerFadeIn 0.25s ease;
+}
+
+.somer-about-modal__backdrop {
+  position:   absolute;
+  inset:      0;
+  background: rgba(28, 45, 58, 0.75);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.somer-about-modal__box {
+  position:      relative;
+  background:    var(--somer-white);
+  border-radius: 20px;
+  width:         90%;
+  max-width:     480px;
+  max-height:    85vh;
+  overflow-y:    auto;
+  box-shadow:    0 24px 64px rgba(0,0,0,0.35);
+  font-family:   var(--somer-font);
+  animation:     somerFadeIn 0.3s ease;
+}
+
+.somer-about-modal__header {
+  display:         flex;
+  align-items:     center;
+  justify-content: space-between;
+  padding:         20px 24px 16px;
+  border-bottom:   2px solid var(--somer-light);
+  position:        sticky;
+  top:             0;
+  background:      var(--somer-white);
+  border-radius:   20px 20px 0 0;
+}
+
+.somer-about-modal__logo {
+  font-size:      20px;
+  font-weight:    800;
+  color:          var(--somer-primary);
+  letter-spacing: 0.04em;
+}
+
+.somer-about-modal__close {
+  background:    none;
+  border:        none;
+  cursor:        pointer;
+  color:         var(--somer-muted);
+  font-size:     18px;
+  width:         32px;
+  height:        32px;
+  border-radius: 50%;
+  display:       flex;
+  align-items:   center;
+  justify-content: center;
+  transition:    background 0.2s;
+}
+.somer-about-modal__close:hover {
+  background: var(--somer-light);
+  color:      var(--somer-dark);
+}
+
+.somer-about-modal__body {
+  padding: 20px 24px 28px;
+}
+
+.somer-about-modal__title {
+  font-size:     22px;
+  font-weight:   800;
+  color:         var(--somer-dark);
+  margin:        0 0 10px;
+  line-height:   1.3;
+}
+
+.somer-about-modal__desc {
+  font-size:   15px;
+  color:       #4B5563;
+  line-height: 1.65;
+  margin:      0 0 24px;
+}
+
+.somer-about-modal__steps {
+  display:        flex;
+  flex-direction: column;
+  gap:            16px;
+  margin-bottom:  24px;
+}
+
+.somer-about-modal__step {
+  display:     flex;
+  align-items: flex-start;
+  gap:         14px;
+  padding:     14px;
+  background:  var(--somer-light);
+  border-radius: 12px;
+}
+
+.somer-about-modal__step-icon {
+  font-size:   24px;
+  flex-shrink: 0;
+  line-height: 1;
+  margin-top:  2px;
+}
+
+.somer-about-modal__step strong {
+  display:     block;
+  font-size:   14px;
+  font-weight: 700;
+  color:       var(--somer-dark);
+  margin-bottom: 4px;
+}
+
+.somer-about-modal__step p {
+  font-size:   13px;
+  color:       var(--somer-muted);
+  margin:      0;
+  line-height: 1.5;
+}
+
+.somer-about-modal__footer {
+  text-align: center;
+  padding-top: 4px;
+}
+
+.somer-about-modal__version {
+  font-size: 12px;
+  color:     var(--somer-muted);
+}
+
+/*  Feedback button fixes  */
+
+.somer-card__btn {
+  transition: all 0.15s ease !important;
+  cursor:     pointer;
+}
+.somer-card__btn:active {
+  transform: scale(0.95) !important;
+}
+.somer-card__btn--yes:hover { background: #D4F5E9 !important; border-color: var(--somer-mint) !important; }
+.somer-card__btn--no:hover  { background: #FDECEA !important; border-color: #E74C3C !important; }
+
+/*  About SOMER button on card (styled like a link but is a button)  */
+
+.somer-card__learn {
+  background:    none;
+  border:        none;
+  cursor:        pointer;
+  font-size:     12px;
+  color:         var(--somer-primary);
+  font-weight:   600;
+  font-family:   var(--somer-font);
+  padding:       4px 8px;
+  border-radius: 6px;
+  transition:    all 0.15s;
+  text-decoration: none;
+}
+.somer-card__learn:hover {
+  background:      var(--somer-light);
+  text-decoration: none;
+}
+.somer-card__learn:active {
+  transform: scale(0.97);
+}
+
+/*  Overlay feedback section  */
+
+.somer-overlay__feedback {
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  gap:             10px;
+  margin:          16px 0 12px;
+}
+
+.somer-overlay__feedback-label {
+  font-size: 13px;
+  color:     var(--somer-muted);
+}
+
+.somer-overlay__btn {
+  padding:       8px 18px;
+  border-radius: 20px;
+  border:        1px solid var(--somer-border);
+  background:    var(--somer-white);
+  cursor:        pointer;
+  font-size:     14px;
+  font-family:   var(--somer-font);
+  transition:    all 0.15s ease;
+}
+.somer-overlay__btn:hover      { transform: scale(1.08); }
+.somer-overlay__btn--yes:hover { background: #D4F5E9; border-color: var(--somer-mint); }
+.somer-overlay__btn--no:hover  { background: #FDECEA; border-color: #E74C3C; }
+
+/*  About SOMER button on overlay  */
+
+.somer-overlay__about {
+  background:    none;
+  border:        none;
+  cursor:        pointer;
+  color:         var(--somer-muted);
+  font-size:     12px;
+  font-family:   var(--somer-font);
+  margin-bottom: 8px;
+  padding:       4px 8px;
+  border-radius: 6px;
+  transition:    all 0.15s;
+  display:       block;
+  width:         100%;
+  text-align:    center;
+}
+.somer-overlay__about:hover {
+  color:      var(--somer-primary);
+  background: var(--somer-light);
+}
+
+/*  Nudge feedback buttons  */
+
+.somer-nudge__actions {
+  display:     flex;
+  align-items: center;
+  gap:         6px;
+  flex-shrink: 0;
+}
+
+.somer-nudge__feedback {
+  background:    none;
+  border:        1px solid var(--somer-border);
+  border-radius: 20px;
+  padding:       3px 10px;
+  cursor:        pointer;
+  font-size:     14px;
+  transition:    all 0.15s;
+}
+.somer-nudge__feedback:hover  { background: var(--somer-light); transform: scale(1.1); }
+
+/*  Video Suggestion Card  */
+
+.somer-card--video {
+  border-color: var(--somer-mint) !important;
+  cursor:       default;
+}
+
+.somer-video__container {
+  display:         flex;
+  gap:             12px;
+  padding:         12px 16px;
+  cursor:          pointer;
+  transition:      background 0.2s;
+  border-radius:   0;
+  text-decoration: none;  /* <a> tag reset */
+  color:           inherit;
+  outline:         none;
+}
+.somer-video__container:hover {
+  background:      var(--somer-light);
+  text-decoration: none;
+}
+.somer-video__container:focus {
+  outline: 2px solid var(--somer-primary);
+  outline-offset: -2px;
+}
+
+.somer-video__thumb-wrap {
+  position:    relative;
+  flex-shrink: 0;
+  width:       140px;
+  height:      79px;
+  border-radius: 8px;
+  overflow:    hidden;
+  background:  var(--somer-light);
+}
+
+.somer-video__thumb {
+  width:      100%;
+  height:     100%;
+  object-fit: cover;
+  display:    block;
+  transition: transform 0.3s;
+}
+.somer-video__container:hover .somer-video__thumb {
+  transform: scale(1.05);
+}
+
+.somer-video__play {
+  position:        absolute;
+  inset:           0;
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  background:      rgba(0,0,0,0.35);
+  color:           white;
+  font-size:       28px;
+  opacity:         0;
+  transition:      opacity 0.2s;
+  border-radius:   8px;
+}
+.somer-video__container:hover .somer-video__play {
+  opacity: 1;
+}
+
+.somer-video__duration {
+  position:      absolute;
+  bottom:        5px;
+  right:         6px;
+  background:    rgba(0,0,0,0.75);
+  color:         white;
+  font-size:     10px;
+  font-weight:   600;
+  padding:       2px 5px;
+  border-radius: 3px;
+  font-family:   var(--somer-font);
+}
+
+.somer-video__info {
+  flex:           1;
+  min-width:      0;
+  display:        flex;
+  flex-direction: column;
+  gap:            4px;
+}
+
+.somer-video__mood {
+  font-size:   11px;
+  font-weight: 700;
+  color:       var(--somer-mint);
+  letter-spacing: 0.03em;
+}
+
+.somer-video__title {
+  font-size:   14px;
+  font-weight: 700;
+  color:       var(--somer-dark);
+  margin:      0;
+  line-height: 1.35;
+  display:     -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow:    hidden;
+}
+
+.somer-video__body {
+  font-size:   12px;
+  color:       var(--somer-muted);
+  margin:      0;
+  line-height: 1.5;
+  display:     -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow:    hidden;
+}
+
+.somer-video__meta {
+  display:     flex;
+  align-items: center;
+  gap:         5px;
+  margin-top:  2px;
+}
+
+.somer-video__emoji { font-size: 14px; }
+
+.somer-video__channel {
+  font-size:   11px;
+  color:       var(--somer-muted);
+  font-weight: 500;
+}
+
+.somer-video__cta {
+  font-size:   11px;
+  font-weight: 600;
+  color:       var(--somer-primary);
+  margin-left: auto;
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOMER</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header__brand">
+      <span class="header__logo">SOMER</span>
+      <span class="header__sub">Feed Wellbeing</span>
+    </div>
+    <label class="toggle" title="Enable/Disable SOMER">
+      <input type="checkbox" id="toggle-enabled" checked>
+      <span class="toggle__slider"></span>
+    </label>
+  </header>
+
+  <!-- Status Banner -->
+  <div class="status" id="status-banner">
+    <span class="status__dot" id="status-dot"></span>
+    <span class="status__text" id="status-text">Monitoring your feed</span>
+  </div>
+
+  <!-- Session Stats -->
+  <section class="stats">
+    <div class="stats__title">This Session</div>
+    <div class="stats__grid">
+      <div class="stat-card stat-card--els">
+        <div class="stat-card__value" id="stat-avg-els">—</div>
+        <div class="stat-card__label">Avg ELS</div>
+      </div>
+      <div class="stat-card stat-card--posts">
+        <div class="stat-card__value" id="stat-posts">—</div>
+        <div class="stat-card__label">Posts Scored</div>
+      </div>
+      <div class="stat-card stat-card--interventions">
+        <div class="stat-card__value" id="stat-interventions">—</div>
+        <div class="stat-card__label">Interventions</div>
+      </div>
+      <div class="stat-card stat-card--spiral">
+        <div class="stat-card__value" id="stat-spiral">—</div>
+        <div class="stat-card__label">Spiral State</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ELS Meter -->
+  <section class="els-section">
+    <div class="els-section__label">
+      <span>Session Emotional Load</span>
+      <span id="els-level-badge" class="els-badge els-badge--calm">CALM</span>
+    </div>
+    <div class="els-bar">
+      <div class="els-bar__fill" id="els-bar-fill" style="width: 0%"></div>
+      <div class="els-bar__zones">
+        <span class="zone zone--calm">Calm</span>
+        <span class="zone zone--elevated">Elevated</span>
+        <span class="zone zone--high">High</span>
+        <span class="zone zone--critical">Critical</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mood Meter -->
+  <section class="mood">
+    <div class="mood__title">How are you feeling?</div>
+    <div class="mood__emojis">
+      <button class="mood__btn" data-score="1" title="Very bad"></button>
+      <button class="mood__btn" data-score="2" title="Not great"></button>
+      <button class="mood__btn" data-score="3" title="Okay"></button>
+      <button class="mood__btn" data-score="4" title="Good"></button>
+      <button class="mood__btn" data-score="5" title="Great"></button>
+    </div>
+    <div class="mood__response" id="mood-response"></div>
+  </section>
+
+  <!-- Settings -->
+  <section class="settings">
+    <div class="settings__title">Settings</div>
+
+    <label class="setting-row">
+      <span class="setting-row__label">Age profile</span>
+      <select id="setting-age" class="setting-row__select">
+        <option value="child">Child (under 13)</option>
+        <option value="teen"  selected>Teen (13–17)</option>
+        <option value="adult">Adult (18+)</option>
+      </select>
+    </label>
+
+    <label class="setting-row">
+      <span class="setting-row__label">Show nudges</span>
+      <label class="toggle toggle--sm">
+        <input type="checkbox" id="setting-nudges" checked>
+        <span class="toggle__slider"></span>
+      </label>
+    </label>
+  </section>
+
+  <!-- Actions -->
+  <div class="actions">
+    <button class="btn btn--secondary" id="btn-reset">Reset Session</button>
+    <button class="btn btn--primary"   id="btn-feedback">Share Feedback ↗</button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    SOMER v1.0 · <a href="https://somer.ai/privacy" target="_blank">Privacy</a> · All processing on-device
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
